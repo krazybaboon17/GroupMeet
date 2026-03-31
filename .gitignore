@@ -1,0 +1,14 @@
+*.db
+assets/external/
+*.py[cod]
+.states
+.web
+__pycache__/
+credentials.json
+venv/
+events.txt
+user1_events.json
+token.json
+.reflex
+*.swp
+*.bak
