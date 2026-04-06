@@ -12,3 +12,9 @@ token.json
 .reflex
 *.swp
 *.bak
+
+# Temporary data files
+*_db.json
+*.txt
+!requirements.txt
+!README.md
